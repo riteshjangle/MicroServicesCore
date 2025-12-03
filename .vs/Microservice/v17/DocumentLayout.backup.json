@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\Microservice\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{58FEC1EA-E75C-4336-A333-E9F4711D49C2}|GenericRepositoryTest\\GenericRepositoryTest.csproj|c:\\users\\user\\source\\repos\\microservice\\genericrepositorytest\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58FEC1EA-E75C-4336-A333-E9F4711D49C2}|GenericRepositoryTest\\GenericRepositoryTest.csproj|solutionrelative:genericrepositorytest\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58FEC1EA-E75C-4336-A333-E9F4711D49C2}|GenericRepositoryTest\\GenericRepositoryTest.csproj|c:\\users\\user\\source\\repos\\microservice\\genericrepositorytest\\genericrepositorytest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{58FEC1EA-E75C-4336-A333-E9F4711D49C2}|GenericRepositoryTest\\GenericRepositoryTest.csproj|solutionrelative:genericrepositorytest\\genericrepositorytest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{443905B3-0F37-4EAF-9157-277705F11EA8}|GenericFramework\\GenericFramework.csproj|c:\\users\\user\\source\\repos\\microservice\\genericframework\\unitofwork\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{443905B3-0F37-4EAF-9157-277705F11EA8}|GenericFramework\\GenericFramework.csproj|solutionrelative:genericframework\\unitofwork\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{443905B3-0F37-4EAF-9157-277705F11EA8}|GenericFramework\\GenericFramework.csproj|c:\\users\\user\\source\\repos\\microservice\\genericframework\\genericframework.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{443905B3-0F37-4EAF-9157-277705F11EA8}|GenericFramework\\GenericFramework.csproj|solutionrelative:genericframework\\genericframework.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{443905B3-0F37-4EAF-9157-277705F11EA8}|GenericFramework\\GenericFramework.csproj|c:\\users\\user\\source\\repos\\microservice\\genericframework\\genericrepository\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{443905B3-0F37-4EAF-9157-277705F11EA8}|GenericFramework\\GenericFramework.csproj|solutionrelative:genericframework\\genericrepository\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{443905B3-0F37-4EAF-9157-277705F11EA8}|GenericFramework\\GenericFramework.csproj|c:\\users\\user\\source\\repos\\microservice\\genericframework\\extensions\\repositoryextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{443905B3-0F37-4EAF-9157-277705F11EA8}|GenericFramework\\GenericFramework.csproj|solutionrelative:genericframework\\extensions\\repositoryextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{443905B3-0F37-4EAF-9157-277705F11EA8}|GenericFramework\\GenericFramework.csproj|c:\\users\\user\\source\\repos\\microservice\\genericframework\\unitofwork\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{443905B3-0F37-4EAF-9157-277705F11EA8}|GenericFramework\\GenericFramework.csproj|solutionrelative:genericframework\\unitofwork\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{443905B3-0F37-4EAF-9157-277705F11EA8}|GenericFramework\\GenericFramework.csproj|c:\\users\\user\\source\\repos\\microservice\\genericframework\\genericrepository\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{443905B3-0F37-4EAF-9157-277705F11EA8}|GenericFramework\\GenericFramework.csproj|solutionrelative:genericframework\\genericrepository\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GenericFramework.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Microservice\\GenericFramework\\GenericFramework.csproj",
+              "RelativeDocumentMoniker": "GenericFramework\\GenericFramework.csproj",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Microservice\\GenericFramework\\GenericFramework.csproj",
+              "RelativeToolTip": "GenericFramework\\GenericFramework.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-20T13:45:25.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Microservice\\GenericFramework\\GenericRepository\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "GenericFramework\\GenericRepository\\GenericRepository.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Microservice\\GenericFramework\\GenericRepository\\GenericRepository.cs",
+              "RelativeToolTip": "GenericFramework\\GenericRepository\\GenericRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T15:43:34.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GenericRepositoryTest.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Microservice\\GenericRepositoryTest\\GenericRepositoryTest.csproj",
+              "RelativeDocumentMoniker": "GenericRepositoryTest\\GenericRepositoryTest.csproj",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Microservice\\GenericRepositoryTest\\GenericRepositoryTest.csproj",
+              "RelativeToolTip": "GenericRepositoryTest\\GenericRepositoryTest.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-18T10:48:48.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Microservice\\GenericRepositoryTest\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "GenericRepositoryTest\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Microservice\\GenericRepositoryTest\\UnitTest1.cs",
+              "RelativeToolTip": "GenericRepositoryTest\\UnitTest1.cs",
+              "ViewState": "AgIAALcAAAAAAAAAAAAhwM0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T10:45:26.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Microservice\\GenericFramework\\GenericRepository\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "GenericFramework\\GenericRepository\\IGenericRepository.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Microservice\\GenericFramework\\GenericRepository\\IGenericRepository.cs",
+              "RelativeToolTip": "GenericFramework\\GenericRepository\\IGenericRepository.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAA7wEoAAAB6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T15:53:41.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Microservice\\GenericFramework\\UnitOfWork\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "GenericFramework\\UnitOfWork\\UnitOfWork.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Microservice\\GenericFramework\\UnitOfWork\\UnitOfWork.cs",
+              "RelativeToolTip": "GenericFramework\\UnitOfWork\\UnitOfWork.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAswB4AAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T15:52:47.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Microservice\\GenericFramework\\UnitOfWork\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "GenericFramework\\UnitOfWork\\IUnitOfWork.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Microservice\\GenericFramework\\UnitOfWork\\IUnitOfWork.cs",
+              "RelativeToolTip": "GenericFramework\\UnitOfWork\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T15:49:36.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RepositoryExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Microservice\\GenericFramework\\Extensions\\RepositoryExtensions.cs",
+              "RelativeDocumentMoniker": "GenericFramework\\Extensions\\RepositoryExtensions.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Microservice\\GenericFramework\\Extensions\\RepositoryExtensions.cs",
+              "RelativeToolTip": "GenericFramework\\Extensions\\RepositoryExtensions.cs",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAkwKQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T15:49:13.209Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
